@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fintech Transaction Anomaly Detection | Shreyas Patel</title>
+<meta name="description" content="SQL fraud rule engine and 3-page Power BI risk dashboard on 6.36M PaySim transactions. Fraud caught went from 49.8% to 99.4% with 142x fewer alerts.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fintech Transaction Anomaly Detection | Shreyas Patel">
+<meta property="og:description" content="From 49.8% to 99.4% of fraud caught, with 142x fewer alerts. SQL + Power BI.">
+<meta property="og:image" content="https://shreyaspatel.ca/images/projects/fintech-overview.png">
+<meta property="og:url" content="https://shreyaspatel.ca/fintech.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f0f11'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='17' font-weight='700' fill='%23c9f26b'%3ESP%3C/text%3E%3C/svg%3E">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="case-page" data-page="fintechPage">
+<div class="spotlight" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="index.html" id="logo">Shreyas Patel</a>
+  <nav class="links" aria-label="Main">
+    <a href="index.html#work">← All projects</a><a href="index.html#contact">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch light or dark mode">
+      <svg class="moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="case-hero" id="caseHero"></section>
+  <section id="caseLive" hidden></section>
+  <section id="caseScreens"></section>
+  <section id="caseCompare"></section>
+  <section id="caseStory"></section>
+  <section id="caseEnd"></section>
+</main>
+<footer class="footer"><span id="copy"></span><span>Numbers talk. I translate.</span></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Dashboard screenshot" hidden>
+  <button class="icon-btn lb-close" id="lbClose" type="button" aria-label="Close">✕</button>
+  <button class="icon-btn lb-prev" id="lbPrev" type="button" aria-label="Previous screenshot">←</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="icon-btn lb-next" id="lbNext" type="button" aria-label="Next screenshot">→</button>
+</div>
+
+<script src="content.js"></script>
+<script src="case.js"></script>
+</body>
+</html>
